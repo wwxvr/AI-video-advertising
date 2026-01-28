@@ -1,0 +1,6 @@
+openai
+pydantic
+python-dotenv
+Pillow
+requests
+typing_extensions
